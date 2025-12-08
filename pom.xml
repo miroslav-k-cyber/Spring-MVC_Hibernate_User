@@ -107,10 +107,21 @@
         <version>3.3.2</version>
         <configuration>
           <failOnMissingWebXml>false</failOnMissingWebXml>
+          <warSourceDirectory>src/main/webapp</warSourceDirectory>
+          <webResources>
+            <resource>
+              <directory>src/main/webapp</directory>
+              <includes>
+                <include>**/*.jsp</include>
+              </includes>
+              <targetPath>WEB-INF/views</targetPath>
+            </resource>
+          </webResources>
         </configuration>
       </plugin>
 
     </plugins>
   </build>
+
 
 </project>
